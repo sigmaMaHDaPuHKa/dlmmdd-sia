@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.npy
+*.pth
+submission.csv
+/kaggle/
+.DS_Store
